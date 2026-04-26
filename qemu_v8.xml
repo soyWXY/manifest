@@ -4,15 +4,15 @@
         <remote name="u-boot"   fetch="https://github.com/u-boot" />
 
         <include name="common.xml" />
-        <project path="build"                name="soyWXY/build.git"                   revision="llama2" >
+        <project path="build"                name="soyWXY/build.git"                   revision="strawman/static-mem" >
                 <linkfile src="qemu_v8.mk" dest="build/Makefile" />
         </project>
 
         <!-- Misc gits -->
         <project path="optee_rust"           name="apache/incubator-teaclave-trustzone-sdk.git"            revision="2ad0c4852af4d287c1d6e628722cb400475f1300" />
-        <project path="qemu"                 name="qemu/qemu.git"                         revision="refs/tags/v10.0.0" clone-depth="1" />
+        <project path="qemu"                 name="soyWXY/qemu.git"                         revision="strawman/static-mem" clone-depth="1" />
         <project path="hafnium"              name="TF-Hafnium/hafnium.git"                   revision="refs/tags/v2.12" clone-depth="1" />
-        <project path="trusted-firmware-a"   name="TrustedFirmware-A/trusted-firmware-a.git"           revision="refs/tags/v2.13-rc0" clone-depth="1" />
+        <project path="trusted-firmware-a"   name="soyWXY/trusted-firmware-a.git"           revision="strawman/static-mem" clone-depth="1" />
         <project path="mbedtls"              name="Mbed-TLS/mbedtls.git"                  revision="refs/tags/mbedtls-3.6.0" clone-depth="1" />
         <project path="u-boot"               name="u-boot.git"                            revision="refs/tags/v2025.07-rc1" remote="u-boot" clone-depth="1" />
         <project path="xen"                  name="xen-project/xen.git"                   revision="refs/tags/RELEASE-4.20.0" clone-depth="1" />
